@@ -1,0 +1,27 @@
+column_name,description,stored_format,example,notes
+job_id,Unique identifier for each vacancy record,UUID string,626dc27b-dd9a-5cf1-9504-0716239235fe,Intended to uniquely identify each row
+job_title,Title of the advertised role,Text,Senior Loans Officer,Directly reflects the vacancy title
+company_name,Employer or hiring organization,Text,WebZim,May be blank when the source did not name the employer
+city,City or locality attached to the job post,Text,Harare,Can include locality labels such as Harare CBD
+province,Province or broader location label,Text,Harare,Not fully standardized across all rows
+field,Broad occupational or functional field,Text,Finance,May be missing for some records
+industry,Industry associated with the employer or vacancy,Text,Education,May preserve source wording
+sector,Higher-level sector classification,Text,Private,Sparser than field and industry
+employment_type,Nature of employment,Text,Full-Time,Common values include Internship Contract Part-Time and Consultancy
+requires_degree,Whether a degree is explicitly required,Boolean-style text,True,Stored as text values True or False
+qualification_type,Qualification wording extracted from the posting,Text,"Degree, Diploma",May contain combined values
+degree_level,Degree level or education stage if stated,Text,Undergraduate,Examples include Honours Masters and Diploma
+degree_field,Requested discipline or subject area,Text,Accounting or Finance,May be blank when not specified
+professional_certifications,Professional certifications or additional credentials,Array-like text,"[""CPA"", ""ACCA or equivalent""]",Stored as text that looks like a JSON array
+requires_license,Whether a licence is explicitly required,Boolean-style text,False,Stored as text values True or False
+experience_min_years,Minimum years of experience requested,Numeric text,2.0,Often stored with decimal formatting
+skills_needed,Technical or role-specific skills mentioned,Array-like text,"[""credit analysis"", ""business appraisal""]",Stored as text that looks like a JSON array
+specific_software_tools,Named software systems or digital tools,Array-like text,"[""Microsoft Office""]",Empty values often appear as []
+soft_skills_needed,Soft skills or behavioural competencies,Array-like text,"[""communication"", ""teamwork""]",Stored as text that looks like a JSON array
+application_method,Raw application channel wording from the source,Text,"email, physical address",Preserves source wording more closely
+salary_listed,Whether salary information was explicitly listed,Boolean-style text,False,Usually False in this file
+application_method_standardized,Normalized application channel,Text,email,Common values include email online physical other and Unknown
+posted_month,Posting month when available,Numeric text,5.0,Stored as numeric text with decimal formatting
+posted_year,Posting year when available,Numeric text,2026.0,Useful together with posted_month for date reconstruction
+deadline_month,Application deadline month when available,Numeric text,6.0,Contains missing values in many rows
+deadline_year,Application deadline year when available,Numeric text,2026.0,Includes a small number of outlier values
