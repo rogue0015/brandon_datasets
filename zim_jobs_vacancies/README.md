@@ -4,7 +4,7 @@ This folder contains a structured dataset of job vacancies relevant to Zimbabwe.
 
 ## File
 
-- `vacancies_to_june_2026.csv`
+- `vacancies.csv`
 
 ## Overview
 
@@ -23,6 +23,12 @@ At the time of documentation, the CSV contains 9,185 rows.
 Based on the `posted_month` and `posted_year` fields, the vacancy posting range covered in this file runs from `2024-01-01` to `2026-06-01`.
 
 The deadline fields cover a wider and less consistent range because some rows have missing values and a small number of outlier dates, so the posting range is the more reliable summary of dataset coverage.
+
+## Update Notes (18 August 2026)
+
+- Added one more data source.
+- Duplicate posts might exist.
+- Data collected up to 18 August 2026. The CSV now contains 17,964 rows.
 
 ## Column Guide
 
